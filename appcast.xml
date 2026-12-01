@@ -58,5 +58,13 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/maxlo-tju/migrate-updates/releases/download/v1.0.2-build9/MaxloMigrate-1.0.2-build9.dmg" length="4918738" type="application/octet-stream" sparkle:edSignature="SIFLEU7lcEyNFbsWzdgfRVwGQgFSbwGQBmDwMBK5vtrJWp2vtIWwQBf4Hql0Kr+alDihZKEJieRyLXNqp5wdBQ=="/>
         </item>
+            <item>
+            <title>Maxlo Migrate 1.0.3 (build 10)</title>
+            <pubDate>Tue, 01 Dec 2026 20:39:51 +0000</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/maxlo-tju/migrate-updates/releases/download/v1.0.3-build10/MaxloMigrate-1.0.3-build10.dmg" length="4990200" type="application/octet-stream" sparkle:edSignature="MhgaDsbtPrRJTECuGAb0F2ShUfceDo8jMBhZvI3JEcng9NRoh7eJCbOsg5M5VkRm/cgu2eZ9ORrzpGiWamMsDQ=="/>
+        </item>
     </channel>
 </rss>
